@@ -14,6 +14,7 @@
         'security/ir.model.access.csv',
         'security/rules.xml',
         'views/analytic_line_views.xml',
+        'views/timer_views.xml',
     ],
     'installable': True,
     'application': False,
